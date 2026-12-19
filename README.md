@@ -13,15 +13,6 @@ Hello! I'm Quiet Person.
 I'm a web development student passionate about technology, creative design, and artificial intelligence.
 
 I enjoy transforming ideas into functional digital experiences through programming, design, and AI-powered tools. 
-
-👨‍💻 ABOUT ME
-
-Hello! I'm Quiet Person.
-
-I'm a web development student passionate about technology, creative design, and artificial intelligence.
-
-I enjoy transforming ideas into functional digital experiences through programming, design, and AI-powered tools.
-
 - 💻 Frontend Development
 - 🎨 UI/UX Design
 - 🤖 Artificial Intelligence
