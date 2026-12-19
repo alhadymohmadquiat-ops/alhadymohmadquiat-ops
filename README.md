@@ -1,8 +1,18 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=venom&color=0:080B12,100:007BFF&height=200&section=header&text=QUIET%20PERSON&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=FRONTEND%20DEVELOPER%20%7C%20WEB%20DESIGNER&descSize=15&descAlignY=65" width="100%" />Building Ideas Into Digital Experiences.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,100:007BFF&height=220&section=header&text=QUIET%20PERSON&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=FRONTEND%20DEVELOPER%20%7C%20WEB%20DESIGNER&descSize=15&descAlignY=60" width="100%" />
+</p><h3 align="center">Building Ideas Into Digital Experiences.</h3><p align="center">
+  <a href="https://github.com/alhadymohmadquiat-ops">
+    <img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-007BFF?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>---
 
-""GitHub" (https://img.shields.io/badge/GitHub-080B12?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/alhadymohmadquiat-ops)
+👨‍💻 ABOUT ME
 
-</div>---
+Hello! I'm Quiet Person.
+
+I'm a web development student passionate about technology, creative design, and artificial intelligence.
+
+I enjoy transforming ideas into functional digital experiences through programming, design, and AI-powered tools. 
 
 👨‍💻 ABOUT ME
 
